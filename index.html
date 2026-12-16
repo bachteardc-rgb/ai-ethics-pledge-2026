@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사회복지사 인공지능 실천윤리 가이드라인 · 함께 읽고 실천하기</title>
+<meta name="description" content="사회복지 현장에서 AI를 안전하고 윤리적으로 쓰기 위한 7대 실천 기준을 확인하고, 함께 읽고 실천하겠다는 동참 서명을 남기는 페이지입니다. 원출처: 서울특별시사회복지사협회 2026 정책토론회 자료집 「사회복지사 인공지능 실천윤리 가이드라인(안)」.">
+<meta property="og:title" content="사회복지사 인공지능 실천윤리 가이드라인 · 함께 읽고 실천하기">
+<meta property="og:description" content="현장의 AI 사용률은 92.7~97.0%, 공식 도입은 22.8%. 사회복지사 AI 실천윤리 7대 기준을 읽고 실천에 동참해 주세요.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* 사회복지 현장 공유용 — AI 실천윤리 가이드라인 동참 페이지
+   색·서체 체계: paper #F4EEE0 / deep green #12362D / gold #E6CB8D
+   내부 링크는 모두 상대 경로(./book/ 등)를 씁니다. */
+:root {
+  color-scheme: light;
+  --paper: #f4eee0;
+  --sheet: #fffdf8;
+  --band: #e9dfc6;
+  --ink: #16332b;
+  --ink-soft: #5d6a61;
+  --line: #d8ccb1;
+  --accent: #1a4a3d;
+  --accent-deep: #123229;
+  --accent-wash: #e9dfc6;
+  --gold: #8f6b2c;
+  --gold-light: #e6cb8d;
+  --cream: #f7efdc;
+  --warn: #a8480f;
+  --warn-wash: #fbe9dc;
+  --font-display: "Noto Serif KR", "Nanum Myeongjo", "Batang", serif;
+  --font-body: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--font-body); font-size: 16px; line-height: 1.7;
+  word-break: keep-all; overflow-wrap: anywhere;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+a { color: var(--accent-deep); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+[hidden] { display: none !important; }
+
+/* ───── 머리 ───── */
+.head {
+  padding: 56px 0 46px; color: var(--cream);
+  background:
+    radial-gradient(circle at 88% 18%, rgba(230,203,141,.20), transparent 46%),
+    radial-gradient(circle at 12% 110%, rgba(230,203,141,.10), transparent 50%),
+    #12362d;
+}
+.host { font-size: 14px; font-weight: 700; color: var(--gold-light); letter-spacing: 0.02em; margin: 0 0 18px; }
+.head h1 { font-weight: 700; line-height: 1.2; letter-spacing: -0.01em; }
+.head h1 span { display: block; }
+.h-sm { font-family: var(--font-body); font-size: clamp(22px, 5.4vw, 34px); }
+.h-lg { font-family: var(--font-display); font-size: clamp(52px, 14vw, 92px); line-height: 1.15; }
+.h-gold { font-family: var(--font-display); font-size: clamp(34px, 9.4vw, 62px); color: var(--gold-light); }
+.kind { display: flex; align-items: center; gap: 16px; margin: 14px 0 0; font-family: var(--font-display); font-size: clamp(20px, 4.6vw, 26px); font-weight: 600; }
+.kind::after { content: ""; flex: 0 1 220px; height: 1px; background: var(--gold-light); opacity: .7; }
+.head-lead { margin: 20px 0 0; max-width: 34em; color: rgba(247,239,220,.86); font-size: 16px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; margin-top: 28px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 52px; padding: 0 28px;
+  background: var(--accent); color: #fff; border: 0; border-radius: 6px;
+  font: 700 17px/1 var(--font-body); text-decoration: none; cursor: pointer;
+  transition: background .15s;
+}
+.btn:hover { background: var(--accent-deep); }
+.btn[disabled] { background: #a9b3a6; cursor: not-allowed; }
+.head .btn { background: var(--gold-light); color: #12362d; }
+.head .btn:hover { background: #f1dcab; }
+.head .btn.outline { background: transparent; color: var(--cream); border: 2px solid rgba(247,239,220,.7); }
+.head .btn.outline:hover { border-color: var(--gold-light); color: var(--gold-light); background: transparent; }
+.pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 12px; border-radius: 999px;
+  font-size: 14px; font-weight: 700;
+  background: var(--cream); color: var(--accent-deep);
+}
+.pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+
+/* ───── 사실 띠 ───── */
+.band { background: var(--band); padding: 6px 0; }
+.facts { margin: 0; padding: 0; }
+.facts div { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 12px 0; align-items: baseline; }
+.facts div + div { border-top: 1px solid var(--line); }
+.facts dt { font-weight: 700; font-size: 14px; color: var(--gold); }
+.facts dd { margin: 0; font-weight: 500; font-variant-numeric: tabular-nums; }
+
+/* ───── 본문 구획 ───── */
+section.blk { padding: 44px 0; border-top: 1px solid var(--line); }
+.sec-kicker { margin: 0 0 6px; font-size: 14px; font-weight: 700; color: var(--gold); letter-spacing: .02em; }
+.sec-title { font-family: var(--font-display); font-size: 26px; font-weight: 700; margin-bottom: 8px; line-height: 1.35; }
+.sec-note { margin: 0 0 22px; color: var(--ink-soft); font-size: 15px; }
+.sec-src { margin: 16px 0 0; color: var(--ink-soft); font-size: 13px; line-height: 1.6; }
+.why p { margin: 0; max-width: 42em; }
+.why p + p { margin-top: 6px; }
+
+/* 통계 카드 */
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0 0 20px; }
+.stat {
+  background: var(--sheet); border: 1px solid var(--line); border-radius: 10px;
+  padding: 18px 16px 16px; display: flex; flex-direction: column; gap: 4px;
+}
+.stat .n { font-family: var(--font-display); font-weight: 700; font-size: clamp(34px, 8vw, 44px); line-height: 1.1; color: var(--accent-deep); font-variant-numeric: tabular-nums; }
+.stat .n small { font-family: var(--font-body); font-size: 18px; font-weight: 700; margin-left: 2px; }
+.stat .l { font-weight: 700; font-size: 16px; line-height: 1.4; }
+.stat .c { color: var(--ink-soft); font-size: 13px; line-height: 1.5; }
+.stat.is-strong { background: #12362d; border-color: #12362d; color: var(--cream); }
+.stat.is-strong .n { color: var(--gold-light); }
+.stat.is-strong .c { color: rgba(247,239,220,.78); }
+.stat-note { margin: 0 0 22px; font-size: 13px; color: var(--ink-soft); }
+
+/* 타임라인 */
+.timeline { list-style: none; margin: 26px 0 0; padding: 0; border-top: 2px solid var(--ink); }
+.timeline li { display: grid; grid-template-columns: 112px 1fr; gap: 4px 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.timeline .date { font-family: var(--font-display); font-weight: 700; color: var(--gold); white-space: nowrap; }
+.timeline .what { font-weight: 700; line-height: 1.45; }
+.timeline .desc { grid-column: 2; color: var(--ink-soft); font-size: 14px; line-height: 1.55; margin-top: -2px; }
+
+/* 윤리 기준 카드 */
+.std-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.std {
+  display: grid; grid-template-columns: 54px 1fr; gap: 4px 14px; align-items: start;
+  background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px 16px 14px;
+}
+.std .no { font-family: var(--font-display); font-weight: 700; font-size: 22px; color: var(--gold); line-height: 1.25; border-left: 2px solid var(--gold); padding-left: 10px; }
+.std h3 { font-family: var(--font-display); font-size: 20px; font-weight: 700; line-height: 1.35; }
+.std p { grid-column: 2; margin: 2px 0 0; font-size: 15px; line-height: 1.6; color: #274238; }
+
+.tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
+.tag-row li { background: var(--accent-wash); color: var(--accent-deep); border-radius: 999px; padding: 4px 12px; font-size: 14px; font-weight: 700; }
+
+/* 4대 우선 원칙 */
+.sub-title { font-family: var(--font-display); font-size: 22px; font-weight: 700; margin: 34px 0 6px; line-height: 1.4; }
+.rules { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; }
+.rule {
+  display: grid; grid-template-columns: 34px 1fr; gap: 2px 12px;
+  background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px;
+}
+.rule .rn {
+  grid-row: 1 / span 2; width: 28px; height: 28px; border-radius: 50%;
+  background: var(--accent); color: var(--cream); font-weight: 700; font-size: 14px;
+  display: grid; place-items: center; margin-top: 2px;
+}
+.rule .rh { font-weight: 700; font-size: 16px; line-height: 1.45; }
+.rule .rb { font-size: 14px; color: var(--ink-soft); line-height: 1.55; }
+.rule .rc { grid-column: 2; font-size: 12px; color: var(--gold); font-weight: 700; margin-top: 2px; }
+.banner {
+  margin: 16px 0 0; padding: 14px 18px; border-radius: 8px;
+  background: #12362d; color: var(--cream); font-size: 15px; font-weight: 500; line-height: 1.6;
+}
+.banner b { color: var(--gold-light); }
+
+/* 자료집 바로 보기 */
+.book-card { background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 22px 20px; }
+.book-card .file { display: flex; gap: 14px; align-items: center; margin-bottom: 16px; }
+.ficon {
+  flex: none; width: 46px; height: 56px; border-radius: 6px; background: #12362d; color: var(--gold-light);
+  display: grid; place-items: center; font: 700 13px var(--font-body); position: relative;
+}
+.ficon::before { content: ""; position: absolute; right: 0; top: 0; border-style: solid; border-width: 0 12px 12px 0; border-color: transparent var(--sheet) #2c5446 transparent; }
+.fname { font-weight: 700; line-height: 1.4; }
+.fmeta { font-size: 14px; color: var(--ink-soft); }
+.book-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.btn.ghost { background: transparent; color: var(--accent-deep); border: 2px solid var(--accent); }
+.btn.ghost:hover { background: var(--accent-wash); }
+.toc { list-style: none; margin: 16px 0 0; padding: 0; border-top: 2px solid var(--ink); }
+.toc li { border-bottom: 1px solid var(--line); }
+.toc a { display: grid; grid-template-columns: 92px 1fr auto; gap: 10px; align-items: baseline; padding: 12px 4px; text-decoration: none; color: var(--ink); }
+.toc b { font-size: 13px; color: var(--gold); white-space: nowrap; }
+.toc span { font-weight: 600; font-size: 15px; line-height: 1.45; }
+.toc em { font-style: normal; font-size: 13px; color: var(--ink-soft); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* 동참 서명 */
+.pledge { padding-bottom: 60px; }
+.count-card {
+  display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;
+  background: #12362d; color: var(--cream); border-radius: 12px; padding: 18px 22px; margin: 0 0 16px;
+}
+.count-num { font-family: var(--font-display); font-weight: 700; font-size: 42px; line-height: 1.1; color: var(--gold-light); font-variant-numeric: tabular-nums; }
+.count-label { font-size: 15px; font-weight: 500; }
+.count-card.is-off .count-num { opacity: .7; }
+.count-card.is-off .count-label { opacity: .82; }
+
+.card { background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; padding: 28px 24px; }
+.notice { margin: 0 0 20px; padding: 12px 14px; border-radius: 6px; background: var(--warn-wash); color: var(--warn); font-size: 15px; font-weight: 500; line-height: 1.55; }
+form { display: grid; gap: 22px; }
+.row2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px 16px; }
+.field { display: grid; gap: 7px; min-width: 0; }
+label, legend { font-weight: 700; font-size: 15px; padding: 0; }
+.opt { font-weight: 400; color: var(--ink-soft); font-size: 13px; margin-left: 4px; }
+.req { color: var(--warn); margin-left: 2px; }
+input[type="text"], textarea {
+  width: 100%; min-height: 50px; padding: 12px 14px;
+  border: 1px solid #bfb596; border-radius: 6px; background: #fff; color: var(--ink);
+  font: 400 16px/1.5 var(--font-body);
+}
+textarea { min-height: 96px; resize: vertical; }
+input:focus, textarea:focus { outline: 3px solid #d9cba6; border-color: var(--accent); }
+.field.bad input, .field.bad textarea, .field.bad .consent { border-color: var(--warn); }
+.err { font-size: 14px; color: var(--warn); min-height: 0; }
+.err:empty { display: none; }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.field-hint { margin: -2px 0 0; font-size: 13px; color: var(--ink-soft); }
+.counter { justify-self: end; font-size: 12px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+
+.privacy { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.privacy dl { margin: 0; padding: 14px 16px; display: grid; grid-template-columns: 76px 1fr; gap: 6px 12px; font-size: 14px; background: var(--paper); }
+.privacy dt { font-weight: 700; }
+.privacy dd { margin: 0; color: var(--ink-soft); }
+.consent { display: flex; gap: 10px; align-items: flex-start; padding: 14px 16px; border-top: 1px solid var(--line); cursor: pointer; font-weight: 700; font-size: 15px; }
+.consent input { width: 18px; height: 18px; margin: 4px 0 0; accent-color: var(--accent); flex: none; }
+.submit { display: grid; gap: 10px; }
+.submit .btn { width: 100%; }
+.form-err { margin: 0; color: var(--warn); font-size: 15px; font-weight: 500; }
+.form-err:empty { display: none; }
+
+.done h3 { font-family: var(--font-display); font-size: 24px; }
+.done p { margin: 8px 0 0; color: var(--ink-soft); }
+.receipt { margin: 22px 0 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--line); }
+.receipt div { display: grid; grid-template-columns: 108px 1fr; gap: 12px; padding: 11px 0; }
+.receipt div + div { border-top: 1px solid var(--line); }
+.receipt dt { font-weight: 700; font-size: 15px; }
+.receipt dd { margin: 0; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+/* ───── 꼬리말 ───── */
+footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--ink-soft); font-size: 14px; line-height: 1.7; }
+footer b { color: var(--ink); }
+footer p { margin: 0 0 8px; }
+footer .foot-links { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px 18px; font-weight: 700; }
+footer .foot-links a { text-decoration: none; border-bottom: 1px solid currentColor; }
+
+@media (max-width: 560px) {
+  .head { padding: 40px 0 36px; }
+  .kind { white-space: nowrap; }
+  .kind::after { display: none; }
+  .stats { gap: 10px; }
+  .stat { padding: 14px 12px 12px; }
+  .timeline li { grid-template-columns: 1fr; gap: 2px; }
+  .timeline .desc { grid-column: 1; }
+  .std { grid-template-columns: 46px 1fr; padding: 14px 14px 14px 12px; }
+  .card { padding: 22px 16px; }
+  .book-btns { grid-template-columns: 1fr; }
+  .toc a { grid-template-columns: 82px 1fr auto; }
+  .receipt div { grid-template-columns: 96px 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="head">
+  <div class="wrap">
+    <p class="host">사회복지 현장 공유용 · 함께 읽기</p>
+    <h1><span class="h-sm">사회복지사 인공지능</span><span class="h-lg">실천윤리</span><span class="h-gold">가이드라인</span></h1>
+    <p class="kind">함께 읽고 실천하기</p>
+    <p class="head-lead">AI는 이미 현장에 들어와 있습니다. 사회복지사가 스스로 판단하고 책임 있게 AI를 쓰도록 돕는 일곱 가지 윤리 기준을 확인하고, 실천에 동참해 주세요.</p>
+    <div class="actions">
+      <a class="btn" href="#pledge">실천 동참하기</a>
+      <a class="btn outline" href="./book/">가이드라인 읽기</a>
+      <span class="pill">PDF 30쪽 · 7대 윤리 기준</span>
+    </div>
+  </div>
+</header>
+
+<div class="band">
+  <div class="wrap">
+    <dl class="facts">
+      <div><dt>원출처</dt><dd>서울특별시사회복지사협회 2026 정책토론회 자료집 「사회복지사 인공지능(AI) 실천윤리 가이드라인(안)」</dd></div>
+      <div><dt>편집본</dt><dd>「사회복지사 인공지능(AI) 실천윤리 가이드(안) (편집용)」 V03 · 원문 46~70쪽, 78~79쪽 수록</dd></div>
+      <div><dt>뼈대</dt><dd>2대 가치 · 7대 윤리 기준 · 5대 실천 영역</dd></div>
+      <div><dt>자료집</dt><dd>PDF 30쪽 · 휴대폰 바로 보기·내려받기</dd></div>
+    </dl>
+  </div>
+</div>
+
+<main>
+
+  <!-- 1. 가이드라인이 필요한 이유 -->
+  <section class="blk why" id="why" aria-labelledby="t-why">
+    <div class="wrap">
+      <p class="sec-kicker">01 · 왜 지금인가</p>
+      <h2 class="sec-title" id="t-why">가이드라인이 필요한 이유</h2>
+      <p class="sec-note">현장은 이미 AI를 쓰고 있지만, 기관의 공식 도입과 가이드라인은 그 속도를 따라오지 못했습니다.</p>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="n">92.7<small>%</small></div>
+          <div class="l">비영리 활동가 개인 사용률</div>
+          <div class="c">아름다운재단 · 국내 비영리 활동가 302명 · 2026. 4.</div>
+        </div>
+        <div class="stat">
+          <div class="n">97.0<small>%</small></div>
+          <div class="l">업무 활용 경험</div>
+          <div class="c">다음세대재단 · 비영리 활동가 804명 · 660개 조직 · 2026</div>
+        </div>
+        <div class="stat is-strong">
+          <div class="n">22.8<small>%</small></div>
+          <div class="l">조직 차원의 공식 도입</div>
+          <div class="c">다음세대재단 2026 · 문항마다 응답 기준이 다름</div>
+        </div>
+        <div class="stat is-strong">
+          <div class="n">56.2<small>%</small></div>
+          <div class="l">공식 가이드라인이 없는 조직</div>
+          <div class="c">다음세대재단 2026</div>
+        </div>
+      </div>
+      <p class="stat-note">※ 조사 기관과 문항, 응답 대상이 달라 수치를 서로 직접 비교할 수 없습니다.</p>
+
+      <p>AI의 오류나 편향은 이용자가 받을 지원에 영향을 줄 수 있습니다.</p>
+      <p>사회복지사가 AI의 제안을 검토하고 개인정보를 보호하려면 현장에서 함께 쓸 기준이 필요합니다.</p>
+
+      <ol class="timeline" aria-label="AI 윤리 기준이 나오기까지">
+        <li>
+          <div class="date">2023. 4.</div>
+          <div class="what">사회복지사 윤리강령 5차 개정</div>
+          <div class="desc">정보통신기술의 윤리적 문제를 이미 규정</div>
+        </li>
+        <li>
+          <div class="date">2026. 1. 22.</div>
+          <div class="what">인공지능기본법 시행</div>
+          <div class="desc">고영향 AI · 설명받을 권리 · AI 취약계층</div>
+        </li>
+        <li>
+          <div class="date">2026. 8. 21.</div>
+          <div class="what">대한민국 인공지능 윤리원칙</div>
+          <div class="desc">3대 가치 · 7대 원칙 — 분야별 기준의 토대</div>
+        </li>
+        <li>
+          <div class="date">2026. 12. 16.</div>
+          <div class="what">사회복지사 AI 실천윤리 가이드(안)</div>
+          <div class="desc">윤리강령과 국가 원칙을 사회복지의 말로 정리해 정책토론회에서 공개</div>
+        </li>
+      </ol>
+      <p class="sec-src">출처: 아름다운재단(2026. 4.) · 다음세대재단(2026) · 서울특별시사회복지사협회 2026 정책토론회 자료집 발제 2(pp.03~07)에서 인용.</p>
+    </div>
+  </section>
+
+  <!-- 2. 무엇을 어떻게 지킬 것인가 -->
+  <section class="blk" id="standards" aria-labelledby="t-std">
+    <div class="wrap">
+      <p class="sec-kicker">02 · 7대 윤리 기준</p>
+      <h2 class="sec-title" id="t-std">무엇을 어떻게 지킬 것인가</h2>
+      <p class="sec-note">이 가이드는 AI 사용을 막는 규칙이 아니라, 사회복지사가 스스로 판단하고 책임 있게 AI를 쓰도록 돕는 안내서입니다. 핵심 가치인 <b>인간 존엄성</b>과 <b>사회정의</b>를 바탕으로, 일곱 가지 윤리 기준을 다섯 실천 영역(사회복지사 · 이용자 · 동료 · 기관 · 사회)에서 풀어냈습니다.</p>
+
+      <ul class="std-grid">
+        <li class="std">
+          <div class="no">01</div>
+          <h3>인간중심성</h3>
+          <p>AI는 사회복지사와 이용자의 판단을 돕는 도구로 쓰고, 최종 판단은 사람이 하며, AI에 지나치게 의존하지 않도록 한다.</p>
+        </li>
+        <li class="std">
+          <div class="no">02</div>
+          <h3>공공성</h3>
+          <p>인간 존엄성, 사회정의, 이용자 삶의 질을 높이고 이용자와의 신뢰를 쌓는 데 AI를 활용한다.</p>
+        </li>
+        <li class="std">
+          <div class="no">03</div>
+          <h3>형평성</h3>
+          <p>편향과 차별을 막고, 사회적 약자를 포함한 모든 사람이 AI의 혜택과 논의 참여 기회를 공평하게 누리도록 노력한다.</p>
+        </li>
+        <li class="std">
+          <div class="no">04</div>
+          <h3>투명성</h3>
+          <p>AI를 썼다는 사실, 활용 수준, 한계, 판단 기준, 위험을 이해관계자가 알기 쉽게 공유한다.</p>
+        </li>
+        <li class="std">
+          <div class="no">05</div>
+          <h3>책임성</h3>
+          <p>각자의 역할과 책임을 다하고, 문제가 생기면 기록으로 남은 과정을 토대로 원인을 파악해 피해 구제와 재발 방지가 이루어지도록 한다.</p>
+        </li>
+        <li class="std">
+          <div class="no">06</div>
+          <h3>안전성</h3>
+          <p>생명·신체·정신건강·재산에 피해가 없도록 위험 수준에 맞는 안전조치를 마련하고, 오남용에 대비한다.</p>
+        </li>
+        <li class="std">
+          <div class="no">07</div>
+          <h3>프라이버시 보호</h3>
+          <p>부당한 감시를 막고, 개인정보는 정해진 목적의 필요한 범위에서만 처리하며, 정보주체의 자기결정권을 존중한다.</p>
+        </li>
+      </ul>
+
+      <ul class="tag-row" aria-label="다섯 실천 영역">
+        <li>사회복지사</li><li>이용자</li><li>동료</li><li>기관</li><li>사회</li>
+      </ul>
+      <p class="sec-src">실천의 주체는 사회복지사입니다. ‘기관’ 영역은 사회복지사가 소속 기관 안에서 AI 활용 여건을 만들어 가는 기준으로, 실무자는 여건을 요청하고 관리자는 여건을 직접 마련할 책임이 있습니다.</p>
+
+      <h3 class="sub-title">기준끼리 부딪힐 때 — 4대 우선 원칙</h3>
+      <p class="sec-note" style="margin-bottom:0">AI 활용을 두고 기준이 부딪히거나 가이드만으로 판단하기 어려우면, 윤리강령의 다음 기준을 참고합니다.</p>
+      <ol class="rules">
+        <li class="rule">
+          <span class="rn">1</span>
+          <span class="rh">이용자의 이익을 먼저</span>
+          <span class="rb">이해가 충돌하면 아동, 소수자 등 취약한 사람의 권리를 우선해야 합니다.</span>
+          <span class="rc">윤리강령 Ⅰ-3-3-가</span>
+        </li>
+        <li class="rule">
+          <span class="rn">2</span>
+          <span class="rh">혼자 판단하지 않기</span>
+          <span class="rb">신념과 직업적 의무가 부딪히면 동료, 슈퍼바이저와 논의합니다.</span>
+          <span class="rc">윤리강령 Ⅰ-3-3-나</span>
+        </li>
+        <li class="rule">
+          <span class="rn">3</span>
+          <span class="rh">부당한 방침에는 전문직의 가치로</span>
+          <span class="rb">AI 사용을 강요하거나 대면 서비스를 일방적으로 줄이는 정책에 대응합니다.</span>
+          <span class="rc">윤리강령 Ⅰ-3-3-다 · Ⅳ-3</span>
+        </li>
+        <li class="rule">
+          <span class="rn">4</span>
+          <span class="rh">먼저 확인할 것</span>
+          <span class="rb">판단에 앞서 법령, 위탁 협약, 소속 기관의 규정을 확인해야 합니다.</span>
+          <span class="rc">가이드(안) Ⅱ-3</span>
+        </li>
+      </ol>
+      <p class="banner">이 가이드에 없는 사항이나 해석이 엇갈리는 사항은 <b>윤리강령</b>을 따르기를 권합니다.</p>
+      <p class="sec-src">출처: 「사회복지사 인공지능(AI) 실천윤리 가이드(안) (편집용)」 Ⅲ. 기본 체계, Ⅴ. 7대 윤리 기준별 실천 기준, Ⅱ-3. 판단이 어려울 때.</p>
+    </div>
+  </section>
+
+  <!-- 3. 가이드라인 자료집 바로 보기 -->
+  <section class="blk" id="book" aria-labelledby="t-book">
+    <div class="wrap">
+      <p class="sec-kicker">03 · 자료집</p>
+      <h2 class="sec-title" id="t-book">가이드라인 자료집 바로 보기</h2>
+      <p class="sec-note">일곱 가지 윤리 기준과 다섯 실천 영역을 30쪽 PDF로 정리했습니다. 휴대폰에서 바로 보거나 내려받을 수 있습니다.</p>
+
+      <div class="book-card">
+        <div class="file">
+          <div class="ficon" aria-hidden="true">PDF</div>
+          <div>
+            <div class="fname">사회복지사 인공지능(AI) 실천윤리 가이드(안) (편집용)</div>
+            <div class="fmeta">PDF · 30쪽 · 약 5.1MB · 2026. 12. 16. 편집본</div>
+          </div>
+        </div>
+        <div class="book-btns">
+          <a class="btn" href="./book/">자료집 바로 보기</a>
+          <a class="btn ghost" href="./book/ai-ethics-guideline-2026.pdf" download="사회복지사_AI_실천윤리_가이드라인_2026_편집본.pdf">PDF 내려받기</a>
+        </div>
+      </div>
+
+      <ul class="toc" aria-label="자료집 주요 목차">
+        <li><a href="./book/ai-ethics-guideline-2026.pdf#page=1" target="_blank" rel="noopener"><b>Ⅰ. 개요</b><span>목적 · 성격 · 적용 대상과 범위 · 용어의 정의</span><em>1쪽</em></a></li>
+        <li><a href="./book/ai-ethics-guideline-2026.pdf#page=5" target="_blank" rel="noopener"><b>Ⅱ. 윤리강령</b><span>왜 윤리강령에서 출발하는가 · 판단이 어려울 때</span><em>5쪽</em></a></li>
+        <li><a href="./book/ai-ethics-guideline-2026.pdf#page=6" target="_blank" rel="noopener"><b>Ⅲ. 기본 체계</b><span>7대 윤리 기준 한 문장 요약</span><em>6쪽</em></a></li>
+        <li><a href="./book/ai-ethics-guideline-2026.pdf#page=8" target="_blank" rel="noopener"><b>Ⅳ. 가치</b><span>인간 존엄성 · 사회정의</span><em>8쪽</em></a></li>
+        <li><a href="./book/ai-ethics-guideline-2026.pdf#page=8" target="_blank" rel="noopener"><b>Ⅴ. 실천 기준</b><span>7대 윤리 기준별 실천 기준 (인간중심성 ~ 프라이버시 보호)</span><em>8쪽~</em></a></li>
+        <li><a href="./book/ai-ethics-guideline-2026.pdf#page=28" target="_blank" rel="noopener"><b>한눈에 보기</b><span>일곱 가지 윤리 기준 한 문장 요약</span><em>28쪽</em></a></li>
+        <li><a href="./book/ai-ethics-guideline-2026.pdf#page=30" target="_blank" rel="noopener"><b>현장 적용 메모</b><span>우리 기관에서 시작할 일</span><em>30쪽</em></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4. 실천 동참 서명 -->
+  <section class="blk pledge" id="pledge" aria-labelledby="t-pledge">
+    <div class="wrap">
+      <p class="sec-kicker">04 · 함께 실천하기</p>
+      <h2 class="sec-title" id="t-pledge">실천 동참 서명</h2>
+      <p class="sec-note">가이드를 읽고 함께 실천하겠다는 마음을 남겨 주세요. <span class="req">*</span> 표시는 필수 항목입니다.</p>
+
+      <div class="count-card is-off" id="count-card" aria-live="polite">
+        <span class="count-num" id="count-num">—</span>
+        <span class="count-label" id="count-label">동참 현황 불러오는 중</span>
+      </div>
+
+      <div class="card">
+        <form id="form" novalidate>
+          <div class="row2">
+            <div class="field" data-f="name">
+              <label for="f-name">이름(또는 별명)<span class="req">*</span></label>
+              <input type="text" id="f-name" name="name" autocomplete="name" maxlength="30" placeholder="예: 홍길동 또는 별명" required>
+              <div class="err" id="e-name"></div>
+            </div>
+            <div class="field" data-f="org">
+              <label for="f-org">소속 기관/분야<span class="opt">선택</span></label>
+              <input type="text" id="f-org" name="org" autocomplete="organization" maxlength="60" placeholder="예: ○○복지관 / 사례관리">
+              <div class="err" id="e-org"></div>
+            </div>
+          </div>
+
+          <div class="field" data-f="pledge">
+            <label for="f-pledge">실천 다짐 한 줄<span class="opt">선택</span></label>
+            <textarea id="f-pledge" name="pledge" maxlength="120" placeholder="예: 이용자 기록은 기관 계정 AI에만 넣겠습니다."></textarea>
+            <span class="counter" id="pledge-count">0 / 120</span>
+            <div class="err" id="e-pledge"></div>
+          </div>
+
+          <div class="hp" aria-hidden="true">
+            <label for="f-website">이 칸은 비워 두세요</label>
+            <input type="text" id="f-website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="field" data-f="consent">
+            <div class="privacy">
+              <dl>
+                <dt>수집 항목</dt><dd>이름(또는 별명), 소속 기관/분야(선택), 실천 다짐 한 줄(선택)</dd>
+                <dt>이용 목적</dt><dd>동참 인원 집계 및 동참 현황 공유</dd>
+                <dt>보유 기간</dt><dd>동참 현황 운영 기간 동안</dd>
+                <dt>안내</dt><dd>연락처·이메일 등 개인 연락 정보는 받지 않습니다. 동의하지 않을 수 있으며, 이 경우 서명이 접수되지 않습니다.</dd>
+              </dl>
+              <label class="consent" for="f-consent">
+                <input type="checkbox" id="f-consent" name="consent">
+                <span>위 안내 내용을 확인했으며, 동참 서명에 동의합니다.<span class="req">*</span></span>
+              </label>
+            </div>
+            <div class="err" id="e-consent"></div>
+          </div>
+
+          <div class="submit">
+            <p class="form-err" id="form-err" role="alert"></p>
+            <p class="notice" id="gate-notice" role="status" hidden></p>
+            <button class="btn" type="submit" id="submit">실천 동참 서명하기</button>
+          </div>
+        </form>
+
+        <div class="done" id="done" hidden tabindex="-1">
+          <h3>동참 서명이 접수되었습니다</h3>
+          <p id="done-msg">함께해 주셔서 감사합니다. 남겨 주신 다짐은 동참 명단에 함께 기록됩니다.</p>
+          <dl class="receipt">
+            <div><dt>접수 ID</dt><dd id="r-id"></dd></div>
+            <div><dt>이름(또는 별명)</dt><dd id="r-name"></dd></div>
+            <div><dt>소속 기관/분야</dt><dd id="r-org"></dd></div>
+            <div><dt>실천 다짐 한 줄</dt><dd id="r-pledge"></dd></div>
+            <div><dt>현재 동참 인원</dt><dd id="r-count"></dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>사회복지 현장 공유용 편집·요약 페이지입니다. 특정 기관이나 개인의 명의를 대표하지 않습니다.</p>
+    <p><b>원출처</b> · 서울특별시사회복지사협회 2026 정책토론회 자료집 「사회복지사 인공지능(AI) 실천윤리 가이드라인(안)」 (2026. 12. 16.)</p>
+    <p><b>편집본</b> · 「사회복지사 인공지능(AI) 실천윤리 가이드(안) (편집용)」 V03 — 원문 46~70쪽(Ⅰ~Ⅴ장), 78~79쪽(한눈에 보기·현장 적용 메모) 수록</p>
+    <p><b>통계 출처</b> · 아름다운재단(2026. 4.), 다음세대재단(2026) — 정책토론회 자료집 발제 2에서 인용</p>
+    <div class="foot-links">
+      <a href="./book/">가이드라인 자료집</a>
+      <a href="#pledge">실천 동참 서명</a>
+      <a href="#why">가이드라인이 필요한 이유</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ───────── 설정 ─────────
+   Google Apps Script 웹앱을 배포한 뒤 발급된 /exec 주소를 아래 따옴표 안에 붙여 넣으세요.
+   비워 두면 동참 서명은 저장되지 않고, 제출 시 안내 문구만 표시됩니다. */
+var GAS_URL = '';
+
+var MAX = { name: 30, org: 60, pledge: 120 };
+
+var $ = function (id) { return document.getElementById(id); };
+var form = $('form');
+
+function clean(v) {
+  return String(v == null ? '' : v).replace(/[\u0000-\u001f\u007f]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+/* 동참 인원 표시 */
+function setCount(n) {
+  var card = $('count-card');
+  if (typeof n === 'number' && n >= 0) {
+    $('count-num').textContent = n.toLocaleString('ko-KR');
+    $('count-label').textContent = n > 0 ? '명이 함께하고 있습니다' : '첫 번째로 함께해 주세요';
+    card.classList.remove('is-off');
+  } else {
+    $('count-num').textContent = '—';
+    $('count-label').textContent = '동참 서명 저장소 연결 준비 중';
+    card.classList.add('is-off');
+  }
+}
+
+function loadCount() {
+  if (!GAS_URL) { setCount(null); return; }
+  fetch(GAS_URL + (GAS_URL.indexOf('?') >= 0 ? '&' : '?') + 't=' + Date.now())
+    .then(function (r) { return r.json(); })
+    .then(function (res) {
+      if (res && res.ok && typeof res.count === 'number') setCount(res.count);
+      else setCount(null);
+    })
+    .catch(function () { setCount(null); });
+}
+
+/* 검증 */
+function setErr(field, msg) {
+  var box = form.querySelector('[data-f="' + field + '"]');
+  var err = $('e-' + field);
+  if (box) box.classList.toggle('bad', !!msg);
+  if (err) err.textContent = msg || '';
+}
+
+function collect() {
+  return {
+    name: clean($('f-name').value),
+    org: clean($('f-org').value),
+    pledge: clean($('f-pledge').value),
+    consent: $('f-consent').checked,
+    website: $('f-website').value
+  };
+}
+
+function validate(d) {
+  var errs = {};
+  if (!d.name) errs.name = '이름(또는 별명)을 입력해 주세요.';
+  else if (d.name.length > MAX.name) errs.name = '이름(또는 별명)은 30자 이내로 입력해 주세요.';
+  if (d.org.length > MAX.org) errs.org = '소속 기관/분야는 60자 이내로 입력해 주세요.';
+  if (d.pledge.length > MAX.pledge) errs.pledge = '실천 다짐은 120자 이내로 입력해 주세요.';
+  if (!d.consent) errs.consent = '안내 내용을 확인하고 동의해야 서명할 수 있습니다.';
+  return errs;
+}
+
+var FIELDS = ['name', 'org', 'pledge', 'consent'];
+var FOCUS = { name: 'f-name', org: 'f-org', pledge: 'f-pledge', consent: 'f-consent' };
+
+form.addEventListener('input', function (e) {
+  var box = e.target.closest('[data-f]');
+  if (box && box.classList.contains('bad')) setErr(box.getAttribute('data-f'), '');
+  $('form-err').textContent = '';
+  $('gate-notice').hidden = true;
+});
+
+$('f-pledge').addEventListener('input', function (e) {
+  $('pledge-count').textContent = e.target.value.length + ' / ' + MAX.pledge;
+});
+
+function showDone(d, id, count) {
+  $('r-id').textContent = id || '—';
+  $('r-name').textContent = d.name;
+  $('r-org').textContent = d.org || '—';
+  $('r-pledge').textContent = d.pledge || '—';
+  $('r-count').textContent = (typeof count === 'number') ? count.toLocaleString('ko-KR') + '명' : '—';
+  if (typeof count === 'number') setCount(count);
+  form.hidden = true;
+  $('gate-notice').hidden = true;
+  $('form-err').textContent = '';
+  var done = $('done');
+  done.hidden = false;
+  done.focus();
+  done.scrollIntoView({ block: 'center' });
+}
+
+form.addEventListener('submit', function (e) {
+  e.preventDefault();
+  var d = collect();
+  var errs = validate(d);
+  var first = null;
+  FIELDS.forEach(function (f) {
+    setErr(f, errs[f]);
+    if (errs[f] && !first) first = f;
+  });
+  if (first) { $(FOCUS[first]).focus(); return; }
+
+  $('gate-notice').hidden = true;
+  $('form-err').textContent = '';
+
+  /* GAS 주소가 아직 없을 때: 오류 대신 친절한 안내 */
+  if (!GAS_URL) {
+    $('gate-notice').textContent = '현재 동참 서명 시트(GAS) 연결 준비 중입니다. 가이드라인 읽기와 실천 다짐은 그대로 확인하실 수 있습니다.';
+    $('gate-notice').hidden = false;
+    return;
+  }
+
+  var btn = $('submit');
+  btn.disabled = true;
+  btn.textContent = '서명을 남기는 중…';
+  var restore = function () { btn.disabled = false; btn.textContent = '실천 동참 서명하기'; };
+
+  fetch(GAS_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'text/plain;charset=utf-8' },   /* 사전 요청(preflight) 없이 전송 */
+    body: JSON.stringify(d)
+  })
+    .then(function (r) { return r.json(); })
+    .then(function (res) {
+      restore();
+      if (res && res.ok) { showDone(d, res.id, typeof res.count === 'number' ? res.count : null); return; }
+      if (res && res.field && FOCUS[res.field]) {
+        setErr(res.field, res.message || '다시 확인해 주세요.');
+        $(FOCUS[res.field]).focus();
+      } else {
+        $('form-err').textContent = (res && res.message) || '서명을 접수하지 못했습니다. 잠시 후 다시 시도해 주세요.';
+      }
+    })
+    .catch(function () {
+      restore();
+      $('form-err').textContent = '연결이 원활하지 않아 서명을 접수하지 못했습니다. 잠시 후 다시 제출해 주세요.';
+    });
+});
+
+loadCount();
+</script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자료집 · 사회복지사 인공지능 실천윤리 가이드라인</title>
+<meta name="description" content="사회복지사 인공지능(AI) 실천윤리 가이드(안) 편집본(PDF, 30쪽) 보기·내려받기. 원출처: 서울특별시사회복지사협회 2026 정책토론회 자료집.">
+<meta property="og:title" content="자료집 · 사회복지사 인공지능 실천윤리 가이드라인">
+<meta property="og:description" content="7대 윤리 기준과 다섯 실천 영역을 담은 30쪽 PDF를 휴대폰에서 바로 보거나 내려받을 수 있습니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --paper: #f4eee0; --sheet: #fffdf8; --band: #e9dfc6; --ink: #16332b; --ink-soft: #5d6a61;
+  --line: #d8ccb1; --accent: #1a4a3d; --accent-deep: #123229; --gold: #8f6b2c; --gold-light: #e6cb8d; --cream: #f7efdc;
+  --font-display: "Noto Serif KR", "Nanum Myeongjo", "Batang", serif;
+  --font-body: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere; }
+.wrap { max-width: 640px; margin: 0 auto; padding: 0 20px; }
+a { color: var(--accent-deep); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+.head { padding: 44px 0 36px; color: var(--cream);
+  background: radial-gradient(circle at 88% 18%, rgba(230,203,141,.20), transparent 46%), radial-gradient(circle at 12% 110%, rgba(230,203,141,.10), transparent 50%), #12362d; }
+.host { font-size: 14px; font-weight: 700; color: var(--gold-light); letter-spacing: .02em; margin: 0 0 14px; }
+.tag { display: inline-block; font: 700 14px/1 var(--font-body); color: #12362d; background: var(--gold-light); padding: 7px 12px; border-radius: 6px; margin-bottom: 16px; letter-spacing: .08em; }
+h1 { margin: 0; font-weight: 700; line-height: 1.22; letter-spacing: -.01em; }
+h1 span { display: block; }
+.h-sm { font-family: var(--font-body); font-size: clamp(20px, 5.4vw, 28px); }
+.h-lg { font-family: var(--font-display); font-size: clamp(44px, 13vw, 72px); line-height: 1.15; }
+.h-gold { font-family: var(--font-display); font-size: clamp(30px, 9vw, 48px); color: var(--gold-light); }
+.kind { display: flex; align-items: center; gap: 14px; margin: 12px 0 0; font-family: var(--font-display); font-size: clamp(18px, 4.6vw, 22px); font-weight: 600; }
+.kind::after { content: ""; flex: 0 1 160px; height: 1px; background: var(--gold-light); opacity: .7; }
+.when { margin: 16px 0 0; font-size: 14px; color: rgba(247,239,220,.85); line-height: 1.6; }
+
+.get { margin-top: -18px; }
+.card { background: var(--sheet); border: 1px solid var(--line); border-radius: 14px; padding: 22px 20px; box-shadow: 0 6px 24px rgba(18,54,45,.10); }
+.file { display: flex; gap: 14px; align-items: center; margin-bottom: 18px; }
+.ficon { flex: none; width: 46px; height: 56px; border-radius: 6px; background: #12362d; color: var(--gold-light); display: grid; place-items: center; font: 700 13px var(--font-body); position: relative; }
+.ficon::before { content: ""; position: absolute; right: 0; top: 0; border-style: solid; border-width: 0 12px 12px 0; border-color: transparent var(--paper) #2c5446 transparent; }
+.fname { font-weight: 700; line-height: 1.4; }
+.fmeta { font-size: 14px; color: var(--ink-soft); }
+.btns { display: grid; gap: 10px; }
+.btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 56px; border-radius: 10px; text-decoration: none; font: 700 18px/1 var(--font-body); }
+.btn.primary { background: var(--accent); color: var(--cream); }
+.btn.primary:hover { background: var(--accent-deep); }
+.btn.ghost { background: transparent; color: var(--accent-deep); border: 2px solid var(--accent); }
+.btn.ghost:hover { background: var(--band); }
+.btn svg { width: 20px; height: 20px; }
+.hint { margin: 12px 0 0; font-size: 13px; color: var(--ink-soft); line-height: 1.6; }
+
+.sec { margin: 30px 0 0; }
+.sec h2 { font-family: var(--font-display); font-size: 22px; margin: 0 0 10px; }
+.toc { list-style: none; margin: 0; padding: 0; background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; }
+.toc li + li { border-top: 1px solid var(--line); }
+.toc a { display: grid; grid-template-columns: 88px 1fr auto; gap: 10px; align-items: baseline; padding: 14px 16px; text-decoration: none; color: var(--ink); }
+.toc b { font-size: 13px; color: var(--gold); white-space: nowrap; }
+.toc span { font-weight: 500; line-height: 1.45; }
+.toc small { display: block; font-size: 13px; color: var(--ink-soft); font-weight: 400; }
+.toc em { font-style: normal; font-size: 13px; color: var(--ink-soft); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.std-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.std-grid a { display: flex; align-items: baseline; gap: 8px; padding: 11px 12px; background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 15px; line-height: 1.4; }
+.std-grid a:hover { border-color: var(--accent); background: var(--band); }
+.std-grid b { font-family: var(--font-display); color: var(--gold); font-size: 13px; }
+.std-grid em { margin-left: auto; font-style: normal; font-weight: 400; font-size: 12px; color: var(--ink-soft); white-space: nowrap; }
+
+.facts { margin: 0; padding: 4px 16px; background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; }
+.facts div { display: grid; grid-template-columns: 64px 1fr; gap: 10px; padding: 10px 0; }
+.facts div + div { border-top: 1px solid var(--line); }
+.facts dt { font-weight: 700; font-size: 14px; color: var(--gold); }
+.facts dd { margin: 0; font-weight: 500; font-size: 15px; line-height: 1.6; }
+
+.foot { margin: 34px 0 0; padding: 22px 0 40px; border-top: 1px solid var(--line); font-size: 14px; color: var(--ink-soft); line-height: 1.7; }
+.foot p { margin: 0 0 8px; }
+.foot b { color: var(--ink); }
+.foot .back { display: inline-block; margin-top: 8px; font-weight: 700; }
+
+@media (max-width: 420px) {
+  .std-grid { grid-template-columns: 1fr; }
+  .toc a { grid-template-columns: 78px 1fr auto; padding: 13px 12px; }
+}
+</style>
+</head>
+<body>
+<header class="head">
+  <div class="wrap">
+    <p class="host">사회복지 현장 공유용 · 편집본</p>
+    <div class="tag">자료집</div>
+    <h1>
+      <span class="h-sm">사회복지사 인공지능</span>
+      <span class="h-lg">실천윤리</span>
+      <span class="h-gold">가이드라인</span>
+    </h1>
+    <p class="kind">2026 정책토론회 자료집 편집본</p>
+    <p class="when">원문 46~70쪽(Ⅰ~Ⅴ장) · 78~79쪽(한눈에 보기·현장 적용 메모) 수록 · PDF 30쪽</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="get" aria-label="자료집 보기 및 내려받기">
+    <div class="card">
+      <div class="file">
+        <div class="ficon" aria-hidden="true">PDF</div>
+        <div>
+          <div class="fname">사회복지사 인공지능(AI) 실천윤리 가이드(안) (편집용)</div>
+          <div class="fmeta">PDF · 30쪽 · 약 5.1MB</div>
+        </div>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="./ai-ethics-guideline-2026.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+          바로 보기
+        </a>
+        <a class="btn ghost" href="./ai-ethics-guideline-2026.pdf" download="사회복지사_AI_실천윤리_가이드라인_2026_편집본.pdf">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          내려받기
+        </a>
+      </div>
+      <p class="hint">휴대폰에서는 ‘바로 보기’로 연 뒤 공유 버튼에서 ‘파일에 저장’을 고르면 보관할 수 있습니다. 목차의 쪽 번호 링크는 PDF의 해당 쪽으로 바로 열립니다.</p>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="toc-h">
+    <h2 id="toc-h">목차</h2>
+    <ul class="toc">
+      <li><a href="./ai-ethics-guideline-2026.pdf#page=1" target="_blank" rel="noopener"><b>Ⅰ. 개요</b><span>가이드 개요<small>목적 · 성격 · 적용 대상과 범위 · 용어의 정의</small></span><em>1쪽</em></a></li>
+      <li><a href="./ai-ethics-guideline-2026.pdf#page=5" target="_blank" rel="noopener"><b>Ⅱ. 윤리강령</b><span>사회복지사 윤리강령과 가이드<small>왜 윤리강령에서 출발하는가 · 판단이 어려울 때</small></span><em>5쪽</em></a></li>
+      <li><a href="./ai-ethics-guideline-2026.pdf#page=6" target="_blank" rel="noopener"><b>Ⅲ. 기본 체계</b><span>목표 · 가치 · 7대 윤리 기준<small>일곱 가지 윤리 기준, 한 문장 요약</small></span><em>6쪽</em></a></li>
+      <li><a href="./ai-ethics-guideline-2026.pdf#page=8" target="_blank" rel="noopener"><b>Ⅳ. 가치</b><span>인간 존엄성 · 사회정의<small>윤리강령의 핵심 가치를 AI 활용에 적용</small></span><em>8쪽</em></a></li>
+      <li><a href="./ai-ethics-guideline-2026.pdf#page=8" target="_blank" rel="noopener"><b>Ⅴ. 실천 기준</b><span>7대 윤리 기준별 실천 기준<small>다섯 영역 — 사회복지사 · 이용자 · 동료 · 기관 · 사회</small></span><em>8쪽~</em></a></li>
+      <li><a href="./ai-ethics-guideline-2026.pdf#page=28" target="_blank" rel="noopener"><b>한눈에 보기</b><span>가이드라인(안) 요약<small>일곱 가지 윤리 기준 한 문장 요약</small></span><em>28쪽</em></a></li>
+      <li><a href="./ai-ethics-guideline-2026.pdf#page=30" target="_blank" rel="noopener"><b>현장 적용 메모</b><span>우리 기관에서 시작할 일<small>먼저 살펴볼 일 · 설명할 내용 · 다음 회의에 제안할 일</small></span><em>30쪽</em></a></li>
+    </ul>
+  </section>
+
+  <section class="sec" aria-labelledby="std-h">
+    <h2 id="std-h">7대 윤리 기준 바로가기</h2>
+    <ul class="std-grid">
+      <li><a href="./ai-ethics-guideline-2026.pdf#page=8" target="_blank" rel="noopener"><b>01</b> 인간중심성 <em>8쪽</em></a></li>
+      <li><a href="./ai-ethics-guideline-2026.pdf#page=10" target="_blank" rel="noopener"><b>02</b> 공공성 <em>10쪽</em></a></li>
+      <li><a href="./ai-ethics-guideline-2026.pdf#page=13" target="_blank" rel="noopener"><b>03</b> 형평성 <em>13쪽</em></a></li>
+      <li><a href="./ai-ethics-guideline-2026.pdf#page=15" target="_blank" rel="noopener"><b>04</b> 투명성 <em>15쪽</em></a></li>
+      <li><a href="./ai-ethics-guideline-2026.pdf#page=17" target="_blank" rel="noopener"><b>05</b> 책임성 <em>17쪽</em></a></li>
+      <li><a href="./ai-ethics-guideline-2026.pdf#page=21" target="_blank" rel="noopener"><b>06</b> 안전성 <em>21쪽</em></a></li>
+      <li><a href="./ai-ethics-guideline-2026.pdf#page=24" target="_blank" rel="noopener"><b>07</b> 프라이버시 보호 <em>24쪽</em></a></li>
+    </ul>
+  </section>
+
+  <section class="sec" aria-labelledby="info-h">
+    <h2 id="info-h">자료집 정보</h2>
+    <dl class="facts">
+      <div><dt>원출처</dt><dd>서울특별시사회복지사협회 2026 정책토론회 자료집 「사회복지사 인공지능(AI) 실천윤리 가이드라인(안)」 (2026. 12. 16.)</dd></div>
+      <div><dt>편집본</dt><dd>「사회복지사 인공지능(AI) 실천윤리 가이드(안) (편집용)」 V03 — 2차 델파이 조사 결과 반영</dd></div>
+      <div><dt>수록 범위</dt><dd>원문 46~70쪽(Ⅰ~Ⅴ장), 78~79쪽(한눈에 보기·현장 적용 메모)</dd></div>
+      <div><dt>분량</dt><dd>PDF 30쪽 · 약 5.1MB</dd></div>
+      <div><dt>안내</dt><dd>사회복지 현장 공유용 편집본이며, 특정 기관이나 개인의 명의를 대표하지 않습니다.</dd></div>
+    </dl>
+  </section>
+
+  <footer class="foot">
+    <p><b>원출처</b> · 서울특별시사회복지사협회 2026 정책토론회 자료집 「사회복지사 인공지능(AI) 실천윤리 가이드라인(안)」</p>
+    <a class="back" href="../">← 실천윤리 가이드라인 동참 페이지로</a>
+  </footer>
+</main>
+</body>
+</html>
